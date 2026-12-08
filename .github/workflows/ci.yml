@@ -128,7 +128,7 @@ jobs:
 
       - name: Install golangci-lint
         if: matrix.os == 'ubuntu-latest'
-        uses: golangci/golangci-lint-action@v7
+        uses: golangci/golangci-lint-action@v9
         with:
           version: latest
           args: --config=.golangci.yml --timeout=5m
